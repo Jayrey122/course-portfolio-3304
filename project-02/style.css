@@ -32,9 +32,9 @@ body {
 
 .book-page {
     background-color: var(--cream);
-    width: 100%;
+    width: 90%;
     max-width: 800px;
-    max-height: 82vh;
+    max-height: 750px;
     display: flex;
     flex-direction: column;
     align-items: center;
