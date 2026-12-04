@@ -32,11 +32,12 @@ body {
 .book-page {
     background-color: var(--pink-background);
     width: 100%;
-    max-width: 540px;
+    max-width: 480px;
+    max-height: 680px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 48px 40px 32px;
+    padding: 64px 44px 36px;
     border-radius: 6px 16px 16px 6px;
     border: 1px solid #eccce9;
     border-left: 10 px solid var(--dusty-rose);
@@ -126,6 +127,7 @@ body {
 }
 
 .home-footer {
+    margin-top: auto;
     padding-top: 48px;
     text-align: center;
     font-size: 0.85rem;
