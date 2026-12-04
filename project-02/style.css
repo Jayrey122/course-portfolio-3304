@@ -33,16 +33,16 @@ body {
 .book-page {
     background-color: var(--cream);
     width: 100%;
-    max-width: 480px;
+    max-width: 800px;
     max-height: 82vh;
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 64px 44px 36px;
+    padding: 46px 44px 46px;
     border-radius: 6px 16px 16px 6px;
     border: 1px solid #f7aef7;
     border-left: 10 px solid var(--dusty-rose);
-    box-shadow: 0 16px 32px rgba(81, 70, 77, 0.16);
+    box-shadow: 20px 16px 32px rgba(81, 70, 77, 0.16);
 }
 
 .home-header {
