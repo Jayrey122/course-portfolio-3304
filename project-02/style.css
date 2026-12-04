@@ -1,0 +1,134 @@
+:root {
+    --rose:#c6778b;
+    --deep-rose:#a24f68;
+    --gray:#707676;
+    --pink-background:#efc1ef;
+    --mint-background:#97dcce;
+    --dusty-rose:#c48d8d;
+    --mint:#71c6b1;
+    --ink:#51464d;
+    --body-font: 'DM Sans', Arial, sans-serif;
+    --script-font: 'Brush Script MT', 'Segoe Script', cursive;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--mint-background);
+    color: var(--ink);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+.home {
+    background-color: var(--pink-background);
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 40px 32px;
+    border-radius: 6px 16px 16px 6px;
+    border: 1px solid #eccce9;
+    border-left: 10 px solid var(--dusty-rose);
+    box-shadow: 0 16px 32px rgba(162, 79, 104, 0.12);
+}
+
+.home-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f2e1f2;
+    width: 100%;
+}
+
+.home-name {
+    font-family: var(--script-font);
+    font-size: 3.5rem;
+    font-weight: normal;
+    line-height: 1.1;
+    color: var(--rose);
+}
+
+.home-tagline {
+    margin-top: 16px;
+    font-size: 1.15rem;
+    color: var(--gray);
+}
+
+.contents {
+    width: 100%;
+    max-width: 440px;
+}
+
+.contents ul {
+    list-style: none;
+}
+
+.contents li {
+    margin-bottom: 18px;
+}
+
+.contents a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    transition: color 0.3s ease, transform 0.25s ease;
+}
+
+.leader{
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    line-height: 1;
+    font-size: 0.75rem;
+    letter-spacing: 0.4em;
+    color: var(--dusty-rose);
+    transition: color 0.3s ease;
+}
+
+.leader::before {
+    content: '❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀';
+}
+
+.numeral {
+    color: var(--rose);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.contents a:hover {
+    color: var(--deep-rose);
+    transform: translateX(6px);
+}
+
+.contents a:hover .leader {
+    color: var(--mint);
+}
+
+.contents a:hover .numeral {
+    color: var(--ink);
+}
+
+.home-footer {
+    padding-top: 48px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--rose);
+}
