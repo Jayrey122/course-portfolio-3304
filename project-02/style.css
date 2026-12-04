@@ -6,6 +6,7 @@
     --mint-background:#a0d5ca;
     --dusty-rose:#c48d8d;
     --mint:#71c6b1;
+    --cream:#fdf6f6;
     --ink:#51464d;
     --body-font: 'DM Sans', Arial, sans-serif;
     --script-font: 'Brush Script MT', 'Segoe Script', cursive;
@@ -30,7 +31,7 @@ body {
 }
 
 .book-page {
-    background-color: var(--pink-background);
+    background-color: var(--cream);
     width: 100%;
     max-width: 480px;
     max-height: 680px;
@@ -39,7 +40,7 @@ body {
     align-items: center;
     padding: 64px 44px 36px;
     border-radius: 6px 16px 16px 6px;
-    border: 1px solid #eccce9;
+    border: 1px solid #f7aef7;
     border-left: 10 px solid var(--dusty-rose);
     box-shadow: 0 16px 32px rgba(81, 70, 77, 0.16);
 }
