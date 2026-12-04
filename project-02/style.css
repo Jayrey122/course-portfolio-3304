@@ -34,7 +34,7 @@ body {
     background-color: var(--cream);
     width: 100%;
     max-width: 480px;
-    max-height: 680px;
+    max-height: 82vh;
     display: flex;
     flex-direction: column;
     align-items: center;
