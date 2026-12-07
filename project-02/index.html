@@ -5,18 +5,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jazmine Reynolds | Portfolio</title>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans&display=swap" rel="stylesheet"
-    >
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="home">
+<body>
+    <div class="book-wrap">
+        <nav class="book-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Contents</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    
     <main class="book-page">
         <header class="home-header">
             <h1 class="home-name">Jazmine Reynolds</h1>
             <p class="home-tagline">A growing collection of creative chapters!</p>
         </header>
+        
         <nav class="contents" aria-label="Main navigation">
             <ul>
                 <li>
@@ -42,10 +51,18 @@
                 </li>
             </ul>
         </nav>
+        
         <footer class="home-footer">
             <p>&copy; 2026 Jazmine Reynolds. All rights reserved.</p>
             <p aria-hidden="true">❀</p>
         </footer>
     </main>
+
+    <nav class="page-turn" aria-label="Page turn">
+        <span class="turn turn-disabled" aria-disabled="true">❀</span>
+        <span class="turn-label">Page 1</span>
+        <a class="turn" href="about.html" arai-label="Next:About">❀</a>
+    </nav>
+    </div>
 </body>
 </html>
