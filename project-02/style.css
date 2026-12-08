@@ -110,7 +110,7 @@ body {
 }
 
 .numeral {
-    color: var(--rose);
+    color: var(--ink);
     font-weight: 600;
     transition: color 0.3s ease;
 }
@@ -125,7 +125,7 @@ body {
 }
 
 .contents a:hover .numeral {
-    color: var(--ink);
+    color: var(--deep-rose);
 }
 
 .home-footer {
