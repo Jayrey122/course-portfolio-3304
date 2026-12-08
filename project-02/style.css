@@ -508,3 +508,64 @@ body {
         animation: none;
     }
 }
+
+@media (max-width: 768px) {
+    body, .book-wrap {
+        padding: 1rem 0.75rem;
+        overflow-x: hidden;
+    }
+    .book-nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    max-width: 100%;
+    }
+    .book-nav a {
+    text-align: center;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.8rem;
+    }
+    .book {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    .book-leaf {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        padding: 1.75rem 1.25rem;
+        box-sizing: border-box;
+    }
+    .home-name {
+        font-size: 2.2rem;
+        word-wrap: break-word;
+    }
+
+    .contents a {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        width: 100%;
+        overflow: hidden;
+    }
+    .contents .leader {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+    .contents .numeral {
+        font-size: 0.75rem;
+        flex-shrink: 0;
+        max-width: 55%;
+        overflow-wrap: break-word;
+        text-align: right;
+    }
+    .project-card {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+}
