@@ -30,6 +30,83 @@ body {
     padding: 24px 16px;
 }
 
+.title-leaf {
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.title-center {
+    margin: auto 0;
+    padding: 20px 0;
+}
+
+.home-footer {
+    padding-top: 16px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--rose);
+}
+
+.home-footer p {
+    text-align: center !important;
+    margin-bottom: 0;
+}
+
+.contents-leaf {
+    align-items: center;
+}
+
+.contents-leaf h2 {
+    font-size: 2.5rem;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.contents {
+    width: 100%;
+    max-width: 400px;
+    margin: auto 0;
+}
+
+.contents ul {
+    list-style: none;
+}
+
+.contents li {
+    margin-bottom: 20px;
+}
+
+.book .contents a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--mint);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    transition: color 0.3s ease, transform 0.25s ease;
+}
+
+.book .contents .leader {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    line-height: 1;
+    font-size: 0.75rem;
+    letter-spacing: 0.4em;
+    margin: 0 6px;
+    color: var(--rose);
+    transition: color 0.3s ease;
+}
+
+.book .chapter-label, .book .book-tagline, .book .page-number {
+    text-align: center;
+}
+
 .home-name {
     font-family: var(--script-font);
     font-size: 3.5rem;
@@ -51,7 +128,7 @@ body {
     margin-bottom: 18px;
 }
 
-.leader::before {
+.book .contents .leader::before {
     content: '❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀ ❀';
 }
 
@@ -60,12 +137,12 @@ body {
     transform: translateX(6px);
 }
 
-.contents a:hover .leader {
+.book .contents a:hover .leader {
     color: var(--mint);
 }
 
 .contents a:hover .numeral {
-    color: var(--deep-rose);
+    color: var(--pink-background);
 }
 
 .home-footer {
@@ -332,6 +409,89 @@ body {
     .book h1 {
         font-size: 3.5rem;
     }
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 8px;
+}
+
+.project-card {
+    background-color: var(--cream);
+    border: 1px solid var(--dusty-rose);
+    border-left: 4px solid var(--rose);
+    border-radius: 6px;
+    padding: 14px 16px;
+    transition: transform 0.25 ease, border-color 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateX(4px);
+    border-left-color: var(--mint);
+}
+
+.project-card h3 {
+    color: var(--deep-rose);
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.book-leaf .project-card p {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.contact-leaf h2 {
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.contact-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: auto 0;
+}
+
+.contact-links li {
+    background-color: var(--cream);
+    border: 1px solid var(--dusty-rose);
+    border-radius: 8px;
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.contact-label {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--gray);
+    margin-bottom: 4px;
+}
+
+.contact-links a {
+    color: var(--mint);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-links a:hover {
+    color: var(--rose);
+}
+
+.book-leaf .end-mark {
+    text-align: center;
+    font-style: italic;
+    color: var(--rose);
+    margin-top: 16px;
+    margin-bottom: 0;
 }
 
 @media (width < 480px) {
